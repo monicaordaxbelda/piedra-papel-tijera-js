@@ -10,7 +10,7 @@ Juego web interactivo del clásico **Piedra, Papel o Tijera**, desarrollado con 
 - **Diseño responsivo:** Interfaz adaptada a dispositivos móviles y escritorio.
 ## Demo en vivo
 
-Puedes jugar directamente desde tu navegador aquí: *(Añade aquí el enlace de GitHub Pages una vez activado)*
+Puedes jugar directamente desde tu navegador aquí: [Jugar a Piedra, Papel o Tijera](https://monicaordaxbelda.github.io/piedra-papel-tijera-js/)
 
 ## Tecnologías utilizadas
 
@@ -22,4 +22,4 @@ Puedes jugar directamente desde tu navegador aquí: *(Añade aquí el enlace de 
 
 1. Clona este repositorio:
    ```bash
-   git clone [https://github.com/TU_USUARIO/piedra-papel-tijera-js.git](https://github.com/TU_USUARIO/piedra-papel-tijera-js.git)
+   git clone https://github.com/TU_USUARIO/piedra-papel-tijera-js.git
