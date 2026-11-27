@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f7f2;
+    color: #502f5d;
+    padding: 1rem;
+}
+.tarjeta {
+    background-color: #e4b9f5;
+    border: 2px solid #924dad;
+    border-radius: 14px;
+    padding: 2rem;
+    text-align: center;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+h1 {
+    font-size: 1.6rem;
+    margin-bottom: 1.2rem;
+    color: #502f5d;
+}
+/* Configuración */
+.configuracion {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1.2rem;
+}
+.grupo-config {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}
+label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+select {
+    padding: 0.45rem 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #e4b9f5;
+    background-color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+.btn {
+    padding: 0.65rem 1.2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s, opacity 0.2s;
+}
+.btn:active {
+    transform: scale(0.98);
+}
+.btn-primario {
+    background-color: #7e3d97;
+    color: white;
+    margin-top: 0.3rem;
+}
+/* Marcador */
+.marcador {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #7e3d97;
+    color: white;
+    padding: 0.8rem;
+    border-radius: 10px;
+    margin-bottom: 1.2rem;
+}
+.jugador {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+}
+.etiqueta-jugador {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+.puntos {
+    font-size: 2rem;
+    font-weight: 700;
+}
+.vs {
+    font-weight: 800;
+    color: #e4b9f5;
+}
+/* Arena de jugadas */
+.arena {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+}
+.eleccion-box {
+    background-color: white;
+    border: 2px solid #924dad;
+    border-radius: 10px;
+    padding: 1rem;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+}
+.icono {
+    font-size: 2.8rem;
+}
+/* Mensaje de resultado */
+.mensaje {
+    font-size: 1.05rem;
+    font-weight: 600;
+    min-height: 2.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+.mensaje.ganador {
+    background-color: #924dad;
+    color: #ffffff;
+    border: 1px solid #924dad;
+}
+/* Controles del jugador */
+.controles-usuario {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+.btn-jugada {
+    flex: 1;
+    padding: 0.75rem 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: white;
+    border: 2px solid #924dad;
+    color: #502f5d;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+.btn-jugada:hover:not(:disabled) {
+    background-color: #924dad;
+    color: white;
+}
+.btn-jugada:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+.oculto {
+    display: none;
+}
+/* Histórico de partidas */
+.historial {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 2px dashed #e4b9f5;
+    text-align: left;
+}
+.historial-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+.historial-header h2 {
+    font-size: 1.1rem;
+    color: #623575;
+}
+.btn-limpiar {
+    background-color: #c62828;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn-limpiar:hover {
+    opacity: 0.9;
+}
+.lista-historial {
+    list-style: none;
+    max-height: 180px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.item-historial {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-left: 4px solid #924dad;
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.item-historial .detalle {
+    color: #924dad;
+    font-size: 0.78rem;
+    display: block;
+    margin-top: 0.15rem;
+}
+.item-historial .resultado-badge {
+    font-weight: 700;
+    color: #502f5d;
+    background-color: #e4b9f5;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+}
+.historial-vacio {
+    text-align: center;
+    color: #924dad;
+    font-size: 0.9rem;
+    padding: 0.8rem;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+}
