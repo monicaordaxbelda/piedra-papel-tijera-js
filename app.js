@@ -1,5 +1,13 @@
 // Opciones disponibles e iconos asociados
 const OPCIONES = ['piedra', 'papel', 'tijera'];
+// Opciones disponibles e iconos asociados
+const OPCIONES = ['piedra', 'papel', 'tijera'];
+const ICONOS = {
+    piedra: '🪨',
+    papel: '📄',
+    tijera: '✂️'
+};
+const STORAGE_KEY = 'historial_ppt';
 const STORAGE_KEY = 'historial_ppt';
 // Variables de estado de la partida
 let estado = {
